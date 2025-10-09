@@ -1,0 +1,149 @@
+{% extends 'galeria/base.html' %}
+{% load static %}
+{% block content %}
+
+            <section class="conteudo">
+                <section class="banner">
+                    <img class="banner__imagem" src="{% static 'assets/imagens/banner-django.png'%}" alt="Banner Filme Django">
+                    <h1 class="banner__titulo"></h1>
+                </section>
+                <section class="tags">
+                    <p class="tags__titulo">Busque por tags:</p>
+                    <ul class="tags__lista">
+                        <li class="tags__tag">Conceitos</li>
+                        <li class="tags__tag">Caracte...</li>
+                        <li class="tags__tag">Vantagens</li>
+                        <li class="tags__tag">Demonst..</li>
+                    </ul>
+                </section>
+                <section class="galeria">
+                    <div class="cards">
+                        <h2 class="cards__titulo">Navegue pelos slides</h2>
+                        <ul class="cards__lista">
+                            <li class="card">
+                                <a href="{% url 'imagem' %}">
+                                    <img class="card__imagem" src="{% static 'assets/imagens/galeria/carina-nebula.png'%}/" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 01</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Conceitos Centrais do Django: </p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Neste tópico, vamos abordar os conceitos do Django.</p>
+                                        <span>
+                                            <img src="{% static 'assets/ícones/1x/favorite_outline.png'%}/" alt="ícone de coração">
+                                        </span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem' %}">
+                                    <img class="card__imagem" src="{% static 'assets/imagens/galeria/carina-nebula.png'%}/" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 02</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Principais características </p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Nesse tópico, veremos as principais características do Django.</p>
+                                        <span>
+                                            <img src="{% static 'assets/ícones/1x/favorite_outline.png'%}/" alt="ícone de coração">
+                                        </span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/carina-nebula.png"'% }alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 03</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Vantagens e Desvantagens do django</p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Nesse topico vamos abordar as vantagens e desvantagens do djang</p>
+                                        <span>
+                                            <img src="{% static '/assets/ícones/1x/favorite_outline.png'%}" alt="ícone de coração">
+                                        </span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/carina-nebula.png'%}" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 04</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Código simples no django: </p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Nesse tópico, vamos entender como o código Django é estruturado.</p>
+                                        <span>
+                                            <img src="{% static '/assets/ícones/1x/favorite_outline.png'%}" alt="ícone de coração">
+                                        </span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/carina-nebula.png'%}" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 05</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Casos de uso reais</p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Casos de uso reais do Django e como ele é aplicado em projetos.</p>
+                                        <span>
+                                            <img src="{% static '/assets/ícones/1x/favorite_outline.png'%}" alt="ícone de coração">
+                                        </span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/carina-nebula.png'%}" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 06</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Demonstração em python:</p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Aqui veremos uma demonstração prática em Python utilizando o Django.</p>
+                                        <span>
+                                            <img src="{% static '/assets/ícones/1x/favorite_outline.png'%}" alt="ícone de coração">
+                                        </span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/carina-nebula.png'%}" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 07</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Aplicações e Impactos  do django: </p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">As principais aplicações e os impactos do Django no desenv web.</p>
+                                        <span>
+                                            <img src="{% static '/assets/ícones/1x/favorite_outline.png'%}" alt="ícone de coração">
+                                        </span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/carina-nebula.png'%}" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 08</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Conclusão Geral:</p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Nesse tópico, apresentamos a conclusão geral sobre o Django e o Flask.</p>
+                                        <span>
+                                            <img src="{% static '/assets/ícones/1x/favorite_outline.png'%}" alt="ícone de coração">
+                                        </span>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+{% endblock %}

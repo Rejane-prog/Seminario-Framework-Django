@@ -1,0 +1,22 @@
+    {% load static %}
+    
+    <div class="pagina-inicial">
+        <header class="cabecalho">
+            <div class='logo'><img src="{% static '/assets/logo/logo.png'%}" alt="Logo django" /></div>
+            
+            <div class="cabecalho__busca">
+                <div class="busca__fundo">
+                    <input class="busca__input" type="text" placeholder="O que você procura?">
+                    <img class="busca__icone" src="{% static '/assets/ícones/1x/search.png'%}" alt="ícone de search">
+                </div>
+            </div>
+        </header>
+        <main class="principal">
+            <section class="menu-lateral">
+                <nav class="menu-lateral__navegacao">
+                    <a class=''> Home</a>
+                    <a class=''> Novidades</a>
+                    <a class=''> Atualização</a>
+                    <a class=''> Mais Famosos</a>
+                </nav>
+            </section>
