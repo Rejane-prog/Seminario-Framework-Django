@@ -329,7 +329,7 @@ table {
 .rodape {
     background-color: #4fb5599f;
     width: 100%;
-    padding: 1.5rem 3rem;
+    padding: 10px;
     box-sizing: border-box;
     display: flex;
     justify-content: space-between;
@@ -347,7 +347,10 @@ table {
 
 .rodape__texto {
     font-size: 1.1rem;
-    color: #09260b;
+    color: #000000;
+    padding-top: 10px;
+    text-align: center;
+    padding-right: 30px;
 }
 
 .tags {
