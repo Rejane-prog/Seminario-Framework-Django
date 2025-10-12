@@ -39,12 +39,13 @@ footer, header, hgroup, menu, nav, section {
 body {
     line-height: 1;
     min-height: 100vh;
-    background-image: url('/assets/imagens/Fundo.png');
+    background-image: url('../assets/logo/imagem-fundo.png');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    font-family: 'MinhaFonte', sans-serif; 
+    font-family: 'MinhaFonte', sans-serif;
 }
+
 
 .logo{
     font-size: 10px;
@@ -109,7 +110,7 @@ table {
 
 .busca__fundo {
     align-items: center;
-    background-color: #7a915c;
+    background-color: #5c917c;
     border-radius: 8px;
     display: flex;
     margin: 0 auto;
@@ -219,6 +220,7 @@ table {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding-bottom: 50px;
 }
 
 .imagem__conteudo {
@@ -226,13 +228,15 @@ table {
     display: flex;
     flex-direction: column;
     border-radius: 20px 20px 0 0;
-    width: 950px;
+    width: 1200px;
 }
 
 .imagem__imagem {
     width: 100%;
     border-radius: 20px;
+    border: 1px solid #00ff1a; 
 }
+
 
 .menu-lateral {
     padding-right: 1.5rem;
@@ -260,7 +264,15 @@ table {
 
 .menu-lateral__navegacao a:first-child {
     font-weight: bold;
-    color: #78e57d;
+    color: #ffffff;
+    box-sizing: border-box;
+    width: 35%;
+    height: 50px;
+    border-radius: 10px;
+    background: rgba(17, 133, 52, 0.427);
+    padding: 2px;
+    box-sizing: border-box;
+    margin-left: 2.7rem;
 }
 
 .menu-lateral__navegacao img {
@@ -326,7 +338,7 @@ table {
 }
 
 .rodape {
-    background-color: #4fb5599f;
+    background-color: #4fb5799f;
     width: 100%;
     padding: 10px;
     box-sizing: border-box;
@@ -366,7 +378,7 @@ table {
 
 .tags__lista {
     display: flex;
-    color: #044f0a;
+    color: #044f2a;
     width: 1000px;
 }
 
