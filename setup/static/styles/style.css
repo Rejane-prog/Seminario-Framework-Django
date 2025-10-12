@@ -32,7 +32,6 @@ time, mark, audio, video {
     font: inherit;
     vertical-align: baseline;
 }
-/* HTML5 display-role reset for older browsers */
 article, aside, details, figcaption, figure, 
 footer, header, hgroup, menu, nav, section {
     display: block;
@@ -40,7 +39,7 @@ footer, header, hgroup, menu, nav, section {
 body {
     line-height: 1;
     min-height: 100vh;
-    background-image: url('/static/assets/logo/Fundo.png');
+    background-image: url('/assets/imagens/Fundo.png');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
