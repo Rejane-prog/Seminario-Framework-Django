@@ -5,6 +5,12 @@
                 <section class="imagem">
                     <div class="imagem__conteudo">
                         <img class="imagem__imagem" src="{% static '/assets/imagens/galeria/slide-codig.png'%}">
+
+                        <div class="navegacao-slides">
+                            <a href="{% url 'imagem4' %}" class="botao-navegacao botao-voltar">⬅ Voltar</a>
+                            <a href="{% url 'imagem6' %}" class="botao-navegacao">Próximo ➡</a>
+                        </div>
+
                     </div>
                 </section>
             </section>
