@@ -1,6 +1,6 @@
 # 🎓 Seminário Django
 
-<img width="585" height="153" alt="logo" src="https://github.com/user-attachments/assets/cca27e14-a510-4f9f-bb09-0e10d2589509" />
+<img width="585" height="153" alt="logo" src="https://github.com/user-attachments/assets/f7722d37-0154-43a8-b31c-59d6edfec7ac" />
 
 ## Sobre o Projeto
 
