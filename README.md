@@ -33,10 +33,10 @@ O objetivo do seminário é apresentar:
 
 ```bash
 # Clone o repositório
-git clone https://github.com/Rejane-prog/Framework-Django.git
+git clone https://github.com/Rejane-prog/Seminario-Framework-Django.git
 
 # Entre na pasta do projeto
-cd Framework-Django
+cd Seminario-Framework-Django
 
 # Crie e ative o ambiente virtual
 python -m venv venv
