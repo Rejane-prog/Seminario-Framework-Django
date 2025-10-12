@@ -1,0 +1,88 @@
+# 🎓 Seminário Django
+
+<img width="585" height="153" alt="logo" src="https://github.com/user-attachments/assets/cca27e14-a510-4f9f-bb09-0e10d2589509" />
+
+## Sobre o Projeto
+
+Este projeto foi desenvolvido para um **seminário sobre o framework Django**, demonstrando de forma prática:
+
+* Estrutura básica de um projeto Django
+* Organização do código **MTV (Model-Template-View)**
+* Criação de páginas web dinâmicas
+* Exibição de imagens e navegação entre páginas
+* Interface administrativa automática
+
+## Objetivo
+
+O objetivo do seminário é apresentar:
+
+1. Conceitos fundamentais do Django
+2. Estrutura de pastas e organização do código
+3. Criação de views, templates e rotas
+4. Funcionalidades básicas de uma aplicação web
+
+## Tecnologias Utilizadas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat\&logo=django\&logoColor=white)
+
+* HTML5
+* CSS3
+
+## Como Executar
+
+```bash
+# Clone o repositório
+git clone https://github.com/Rejane-prog/Framework-Django.git
+
+# Entre na pasta do projeto
+cd Framework-Django
+
+# Crie e ative o ambiente virtual
+python -m venv venv
+.\venv\Scripts\Activate   # Windows
+source venv/bin/activate  # Linux/Mac
+
+# Instale as dependências
+pip install -r requirements.txt
+
+# Execute as migrações
+python manage.py migrate
+
+# Rode o servidor
+python manage.py runserver
+
+# Abra no navegador
+http://127.0.0.1:8000/
+```
+
+## Estrutura do Projeto
+
+```
+Framework-Django/
+├── setup/         # Configurações do Django
+├── galeria/       # Aplicativo principal
+│   ├── models.py
+│   ├── views.py
+│   ├── urls.py
+│   └── templates/
+├── static/        # CSS e imagens
+├── manage.py
+└── requirements.txt
+```
+
+## Funcionalidades
+
+* Galeria de slides
+* Páginas dinâmicas com templates
+* Interface administrativa pronta do Django
+* Organização de pastas seguindo o padrão MTV
+
+## Conclusão
+
+O projeto demonstra de forma prática os **conceitos do Django**, permitindo entender desde a criação de rotas até a exibição de conteúdo e administração de dados. Serve como base para projetos mais complexos.
+
+## 👩‍💻 Autor
+
+**Rejane Mendonça**
+[GitHub](https://github.com/Rejane-prog)
