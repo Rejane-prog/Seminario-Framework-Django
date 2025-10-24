@@ -36,7 +36,7 @@ O objetivo do seminário é apresentar:
 git clone https://github.com/Rejane-prog/Seminario-Framework-Django.git
 
 # 2️⃣ Entre na pasta correta (onde está o manage.py)
-cd "C:\Users\aluno.EMBARQUEDIGITAL\Downloads\Seminario-Framework-Django-main\Seminario-Framework-Django-main"
+cd Seminario-Framework-Django
 
 # 3️⃣ Crie o ambiente virtual
 python -m venv venv
@@ -49,21 +49,18 @@ venv\Scripts\activate
 # 5️⃣ Instale as dependências
 # Se houver requirements.txt:
 pip install -r requirements.txt
+
 # Se não houver, instale manualmente:
 pip install django python-dotenv
 
 # 6️⃣ Execute as migrações do banco de dados
 python manage.py migrate
 
-# 7️⃣ (Opcional) Crie um superusuário para acessar o admin
-python manage.py createsuperuser
-
-# 8️⃣ Rode o servidor Django
+# 7️⃣ Rode o servidor Django
 python manage.py runserver
 
-# 9️⃣ Abra no navegador
+# 8️⃣ Abra no navegador
 # Site principal: http://127.0.0.1:8000/
-# Painel admin: http://127.0.0.1:8000/admin/
 
 ```
 
