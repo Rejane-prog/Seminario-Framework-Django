@@ -1,0 +1,122 @@
+{% extends 'galeria/base.html' %}
+{% load static %}
+{% block content %}
+        <main class="principal">
+            <section class="menu-lateral">
+                <nav class="menu-lateral__navegacao">
+                    <a class=''> Home</a>
+                    <a class=''> Novidades</a>
+                    <a class=''> Atualização</a>
+                    <a class=''> Mais Famosos</a>
+                </nav>
+            </section>
+            <section class="conteudo">
+                <section class="banner">
+                    <img class="banner__imagem" src="{% static 'assets/imagens/banner-django.png'%}" alt="Banner Filme Django">
+                    <h1 class="banner__titulo"></h1>
+                </section>
+                <section class="tags">
+                    <p class="tags__titulo">Busque por tags:</p>
+                    <ul class="tags__lista">
+                        <li class="tags__tag">Conceitos</li>
+                        <li class="tags__tag">Caracte...</li>
+                        <li class="tags__tag">Vantagens</li>
+                        <li class="tags__tag">Demonst..</li>
+                    </ul>
+                </section>
+                <section class="galeria">
+                    <div class="cards">
+                        <h2 class="cards__titulo">Navegue pelos slides</h2>
+                        <ul class="cards__lista">
+                            <li class="card">
+                                <a href="{% url 'imagem' %}">
+                                    <img class="card__imagem" src="{% static 'assets/imagens/galeria/slide-conceito.png'%}/" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 01</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Conceitos Centrais do Django: </p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Neste tópico, vamos abordar os conceitos do Django.</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem1' %}">
+                                    <img class="card__imagem" src="{% static 'assets/imagens/galeria/slide-caract.png'%}/" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 02</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Principais características </p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Nesse tópico, veremos as principais características do Django.</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem2' %}">
+                                    <img class="card__imagem" src="{% static 'assets/imagens/galeria/slide-van-des.png'%}/" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 03</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Vantagens e Desvantagens do django</p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Nesse topico vamos abordar as vantagens e desvantagens do django</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem3' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/slide-caso.png'%}" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 04</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Casos de usos reais: </p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Nesse tópico, vamos ver os casos reais do django.r</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem4' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/slide-aplicacao.png'%}" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 05</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Aplicações do django: </p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Nesse tópico veremos um breve resumo das principais aplicações e do impacto do Django</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem5' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/slide-coding.png'%}" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 06</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Código simples e demonstração em python:</p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Aqui veremos uma demonstração prática em Python utilizando o Django.</p>
+
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="card">
+                                <a href="{% url 'imagem6' %}">
+                                    <img class="card__imagem" src="{% static '/assets/imagens/galeria/slide-conclu.png'%}" alt="foto">
+                                </a>
+                                <span class="card__tag">Slide 07</span>
+                                <div class="card__info">
+                                    <p class="card__titulo">Conclusão Geral: </p>
+                                    <div class="card__texto">
+                                        <p class="card__descricao">Neste tópico, será apresentada a conclusão geral sobre os frameworks Flask e Django</p>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+{% endblock %}
