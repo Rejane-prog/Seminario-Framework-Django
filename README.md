@@ -90,6 +90,10 @@ Framework-Django/
 
 O projeto demonstra de forma prática os **conceitos do Django**, permitindo entender desde a criação de rotas até a exibição de conteúdo e administração de dados. Serve como base para projetos mais complexos.
 
+## Documentação do Django:
+
+https://docs.djangoproject.com/pt-br/5.2/
+
 ## 👩‍💻 Autor
 
 **Rejane Mendonça**
